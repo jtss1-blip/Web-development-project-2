@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Number Guessing Game</title>
+  <style>
+    body { font-family: Arial; text-align: center; }
+  </style>
+</head>
+<body>
+  <h1>Guess the Number</h1>
+  <p>I am thinking of a number between 1 and 10</p>
+  <input id="guess" type="number">
+  <button onclick="check()">Guess</button>
+  <p id="result"></p>
+
+  <script>
+    const number = Math.floor(Math.random()*10)+1;
+    function check(){
+      const g = document.getElementById("guess").value;
+      document.getElementById("result").innerText =
+        g == number ? "Correct!" : "Try again";
+    }
+  </script>
+</body>
+</html>
